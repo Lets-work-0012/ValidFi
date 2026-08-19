@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feature/zk-proof-generation-service",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "feature/zk-proof-generation-service": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feature/zk-proof-generation-service",
+    "origin"
+  ]
+}
